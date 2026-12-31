@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GeneradorDeContrasenas/GeneradorDeContrasenas.vcxproj" Id="c64b8baf-1a1b-42a4-bee2-a819938ead62" />
+</Solution>
